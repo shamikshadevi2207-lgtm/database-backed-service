@@ -1,4 +1,4 @@
-# Database-Backed Inventory Service (T3)
+# Database-Backed Inventory Service
 
 A beginner-friendly REST API built with **Python, FastAPI, and SQLite**. It stores inventory records in a local database and supports all CRUD operations.
 
@@ -105,7 +105,7 @@ pytest -v
 
 SQLite is included with Python, so no separate database server is required. The default database file is `inventory.db`. To use a different SQLite file, set the `DATABASE_PATH` environment variable before starting the app.
 
-## T3 learning outcomes
+## Learning outcomes
 
 This project demonstrates database connectivity, table creation, SQL INSERT/SELECT/UPDATE/DELETE operations, API integration, request validation, and interactive API documentation.
 
